@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mismo dibujo que assets/brand/logo.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,28H61L73,40V67Q73,73 67,73H52L42,82V73H41Q35,73 35,67V34Q35,28 41,28Z" />
+    <path
+        android:fillColor="#9FA8DA"
+        android:pathData="M61,28V36Q61,40 65,40H73Z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M44,45H56A2,2 0 0 1 56,49H44A2,2 0 0 1 44,45Z" />
+    <path
+        android:fillColor="#3949AB"
+        android:pathData="M44,53H64A2,2 0 0 1 64,57H44A2,2 0 0 1 44,53ZM44,61H60A2,2 0 0 1 60,65H44A2,2 0 0 1 44,61Z" />
+</vector>
